@@ -1,7 +1,7 @@
 # StangaNetLib.Tenancy
 
 [![.NET CI](https://github.com/StangaNet/StangaNetLib.Tenancy/actions/workflows/main.yml/badge.svg)](https://github.com/StangaNet/StangaNetLib.Tenancy/actions/workflows/main.yml)
-![NuGet](https://img.shields.io/badge/nuget-1.0.2-blue)
+![NuGet](https://img.shields.io/badge/nuget-2.0.0-blue)
 ![.NET](https://img.shields.io/badge/.NET-10.0%20%7C%2011.0-512BD4)
 
 ASP.NET Core multi-tenancy: resolve the current tenant from HTTP header, host, path, query string, or claims; populate scoped context and ambient accessor; optional memory-cache store decorator. Uses `Result` / `Guard` from [`StangaNetLib.Core`](https://github.com/StangaNet/StangaNetLib.Core).
@@ -21,7 +21,7 @@ The package is hosted on **GitHub Packages** (pulls Core from the same feed).
 
 ```xml
 <!-- .csproj -->
-<PackageReference Include="StangaNetLib.Tenancy" Version="1.0.2" />
+<PackageReference Include="StangaNetLib.Tenancy" Version="2.0.0" />
 ```
 
 ## Supported frameworks
